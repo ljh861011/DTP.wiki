@@ -1,8 +1,8 @@
-#启动
+# 启动
     java -jar dtp-command-line-0.0.1.jar 
     注意：jdk版本要求1.8及以上
  
-#**命令**
+# **命令**
 ## 1.connect 
      -t 数据库类型：可选值：oracle,sqlserver,db2,mysql
      --url jdbc格式url
