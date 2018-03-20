@@ -1,6 +1,6 @@
 DTP新版传输部署步骤：
 1. 使用工具Command-Tool生成INI配置 2. 编写业务表的触发器3. 配置发送端的ASP服务4. 配置发送端的DTP服务5. 配置接收端的DTP接受服务
-6. 配置数据接收端的ASP服务
+ 6. 配置数据接收端的ASP服务
 
 1. [Command-Tool](https://github.com/ljh861011/DTP/wiki/Command-Tool)
 2. [DTP发送服务](https://github.com/ljh861011/DTP/wiki/DTP%E5%8F%91%E9%80%81%E6%9C%8D%E5%8A%A1)
