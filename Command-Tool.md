@@ -13,6 +13,7 @@
     -a  将所有表导出配置===目前无效
     -t <tableName> <tableName> .... 将指定的表导出配置
     -d  配置导出到的目录，默认导出到当前目录
+    -m  消息类型
     示例：config -t tbl_lanewaste -m 003 -t tbl_task -m 500 -d /Users/lijinhui/Documents/m_code/think/java/dtp-command-line/ini
 ## 3.exit
      退出
